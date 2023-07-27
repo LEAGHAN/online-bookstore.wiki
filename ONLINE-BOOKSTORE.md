@@ -42,7 +42,12 @@ Marketing and Visibility: Building a strong online presence and marketing the we
 Legal and Regulatory Compliance: Online businesses must adhere to various legal and regulatory requirements, such as consumer protection laws, data protection regulations, and tax obligations. Failure to comply with these rules can lead to legal consequences.
 
 ARCHITECHTURAL DIAGRAMS
+
 Class diagram:
 ![image](https://github.com/LEAGHAN/online-bookstore/assets/119583082/a0f16d7b-57af-4728-89a2-83a206118b1d)
+
+Sequence diagram:
+![image](https://github.com/LEAGHAN/online-bookstore/assets/119583082/d8fff356-2bec-431c-a626-4445c589be6c)
+
 
 

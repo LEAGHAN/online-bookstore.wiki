@@ -49,8 +49,12 @@ Class diagram:
 Sequence diagram:
 ![image](https://github.com/LEAGHAN/online-bookstore/assets/119583082/d8fff356-2bec-431c-a626-4445c589be6c)
 
-Use cases diagram:
+Use case diagram:
 ![image](https://github.com/LEAGHAN/online-bookstore/assets/119583082/a07e319c-df41-4c6a-a6e1-85e8b2d52a52)
+
+Flow chart diagram:
+![image](https://github.com/LEAGHAN/online-bookstore/assets/119583082/26445485-d7bf-4887-a1b6-09846c67b077)
+
 
 
 

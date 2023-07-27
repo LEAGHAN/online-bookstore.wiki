@@ -58,6 +58,10 @@ Flow chart diagram:
 Data driven model diagram [DFD]:
 ![image](https://github.com/LEAGHAN/online-bookstore/assets/119583082/9336473d-f6fd-42de-9db8-7a056542c3ce)
 
+Behavioral model diagram:
+![image](https://github.com/LEAGHAN/online-bookstore/assets/119583082/56659d8a-29e6-4746-babc-8cee9620979a)
+
+
 
 
 

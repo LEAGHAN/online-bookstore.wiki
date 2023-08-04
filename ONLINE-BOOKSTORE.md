@@ -44,7 +44,8 @@ Legal and Regulatory Compliance: Online businesses must adhere to various legal 
 ARCHITECHTURAL DIAGRAMS
 
 Class diagram:
-![image](https://github.com/LEAGHAN/online-bookstore/assets/119583082/a0f16d7b-57af-4728-89a2-83a206118b1d)
+![image](https://github.com/LEAGHAN/online-bookstore/assets/119583082/dacf5b0d-82f7-415a-9931-1a5f512f115f)
+
 
 Sequence diagram:
 ![image](https://github.com/LEAGHAN/online-bookstore/assets/119583082/d8fff356-2bec-431c-a626-4445c589be6c)
